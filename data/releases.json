@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:18:37+00:00",
+ "updated": "2026-12-01T08:32:13+00:00",
  "releases": [
   {
    "version": "27.2.1",
@@ -7,7 +7,7 @@
    "released": "2026-11-09T18:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=11092026c",
+   "link": "https://developer.apple.com/news/releases/release-20261109c/",
    "models": [
     "iPad 9th generation and later",
     "iPad Air 4th generation and later",
@@ -23,7 +23,7 @@
    "released": "2026-11-09T18:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=11092026g",
+   "link": "https://developer.apple.com/news/releases/release-20261109g/",
    "models": [
     "iPad 8th generation and later",
     "iPad Air 3rd generation and later",
@@ -39,7 +39,7 @@
    "released": "2026-11-09T18:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=11092026i",
+   "link": "https://developer.apple.com/news/releases/release-20261109i/",
    "models": [
     "iPad 7th generation"
    ],
@@ -51,7 +51,7 @@
    "released": "2026-10-26T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=10262026c",
+   "link": "https://developer.apple.com/news/releases/release-20261026c/",
    "notes": "https://developer.apple.com/go/?id=ipados-27_2-rn",
    "models": [
     "iPad 9th generation and later",
@@ -68,7 +68,7 @@
    "released": "2026-10-26T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=10262026h",
+   "link": "https://developer.apple.com/news/releases/release-20261026h/",
    "notes": "https://developer.apple.com/go/?id=ipados-26_7_2-rn",
    "models": [
     "iPad 8th generation and later",
@@ -85,7 +85,7 @@
    "released": "2026-10-26T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=10262026j",
+   "link": "https://developer.apple.com/news/releases/release-20261026j/",
    "notes": "https://developer.apple.com/go/?id=ipados-18_7_11-rn",
    "models": [
     "iPad 7th generation"
@@ -98,7 +98,7 @@
    "released": "2026-09-28T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=09282026b",
+   "link": "https://developer.apple.com/news/releases/release-20260928b/",
    "models": [
     "iPad 9th generation and later",
     "iPad Air 4th generation and later",
@@ -113,7 +113,7 @@
    "released": "2026-09-28T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=09282026f",
+   "link": "https://developer.apple.com/news/releases/release-20260928f/",
    "models": [
     "iPad 8th generation and later",
     "iPad Air 3rd generation and later",
@@ -129,7 +129,7 @@
    "released": "2026-09-14T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=09142026b",
+   "link": "https://developer.apple.com/news/releases/release-20260914b/",
    "notes": "https://developer.apple.com/go/?id=ipados-27-rn",
    "models": [
     "iPad Pro 12.9-inch 4th generation and later",
@@ -161,7 +161,7 @@
    "released": "2026-09-09T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=09092026g",
+   "link": "https://developer.apple.com/news/releases/release-20260909g/",
    "models": [
     "iPad 8th generation and later",
     "iPad Air 3rd generation and later",
@@ -177,7 +177,7 @@
    "released": "2026-09-08T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=09082026b",
+   "link": "https://developer.apple.com/news/releases/release-20260908b/",
    "models": [
     "iPad 8th generation and later",
     "iPad Air 3rd generation and later",
@@ -192,7 +192,7 @@
    "released": "2026-08-17T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=08172026l",
+   "link": "https://developer.apple.com/news/releases/release-20260817l/",
    "notes": "https://developer.apple.com/go/?id=ipados-18_7-rn",
    "models": [
     "iPad 7th generation"
@@ -201,10 +201,11 @@
   },
   {
    "version": "26.6.1",
-   "build": "",
-   "src": "security",
-   "expires": null,
+   "build": "23G83",
    "released": "2026-08-17T17:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20260817h/",
    "models": [
     "iPad 8th generation and later",
     "iPad Air 3rd generation and later",
@@ -215,11 +216,31 @@
    "sec": "https://support.apple.com/en-us/148282"
   },
   {
-   "version": "26.6",
-   "build": "",
-   "src": "security",
+   "version": "18.7.10",
+   "build": "22H373",
+   "released": "2026-08-10T17:00:00+00:00",
    "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20260810e/",
+   "notes": "https://developer.apple.com/go/?id=ipados-18_7-rn"
+  },
+  {
+   "version": "26.6.1",
+   "build": "23G82",
+   "released": "2026-08-10T17:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20260810b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-26_6-rn"
+  },
+  {
+   "version": "26.6",
+   "build": "23G71",
    "released": "2026-07-27T17:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20260727b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-26_6-rn",
    "models": [
     "iPad 8th generation and later",
     "iPad Air 3rd generation and later",
@@ -231,10 +252,11 @@
   },
   {
    "version": "26.5.2",
-   "build": "",
-   "src": "security",
-   "expires": null,
+   "build": "23F84",
    "released": "2026-06-29T17:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20260629b/",
    "models": [
     "iPad 8th generation and later",
     "iPad Air 3rd generation and later",
@@ -250,7 +272,7 @@
    "released": "2026-05-11T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=05112026i",
+   "link": "https://developer.apple.com/news/releases/release-20260511i/",
    "notes": "https://developer.apple.com/go/?id=ipados-17_7-rn",
    "models": [
     "iPad 6th generation",
@@ -265,7 +287,7 @@
    "released": "2026-05-11T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=05112026k",
+   "link": "https://developer.apple.com/news/releases/release-20260511k/",
    "notes": "https://developer.apple.com/go/?id=ipados-16_7-rn",
    "models": [
     "iPad 5th generation",
@@ -280,7 +302,7 @@
    "released": "2026-05-11T17:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/?id=05112026m",
+   "link": "https://developer.apple.com/news/releases/release-20260511m/",
    "notes": "https://developer.apple.com/go/?id=ipados-15_8-rn",
    "models": [
     "iPad Air 2",
@@ -289,11 +311,26 @@
    "sec": "https://support.apple.com/en-us/127114"
   },
   {
-   "version": "26.5",
-   "build": "",
-   "src": "security",
-   "expires": null,
+   "version": "18.7.9",
+   "build": "22H355",
    "released": "2026-05-11T17:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20260511h/",
+   "notes": "https://developer.apple.com/go/?id=ipados-18_7-rn",
+   "models": [
+    "iPad 7th generation"
+   ],
+   "sec": "https://support.apple.com/en-us/127111"
+  },
+  {
+   "version": "26.5",
+   "build": "23F77",
+   "released": "2026-05-11T17:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20260511b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-26_5-rn",
    "models": [
     "iPad 8th generation and later",
     "iPad Air 3rd generation and later",
@@ -302,17 +339,6 @@
     "iPad mini 5th generation and later"
    ],
    "sec": "https://support.apple.com/en-us/127110"
-  },
-  {
-   "version": "18.7.9",
-   "build": "",
-   "src": "security",
-   "expires": null,
-   "released": "2026-05-11T17:00:00+00:00",
-   "models": [
-    "iPad 7th generation"
-   ],
-   "sec": "https://support.apple.com/en-us/127111"
   },
   {
    "version": "26.4.2",
@@ -1331,10 +1357,18 @@
  "betas": [
   {
    "version": "27.3",
+   "build": "24C5058a",
+   "label": "beta 3",
+   "seen": "2026-11-30T18:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20261130e/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
+  },
+  {
+   "version": "27.3",
    "build": "24C5049d",
    "label": "beta 2",
    "seen": "2026-11-16T18:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/?id=11162026b",
+   "link": "https://developer.apple.com/news/releases/release-20261116b/",
    "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
   },
   {
@@ -1342,7 +1376,7 @@
    "build": "24C5037i",
    "label": "beta",
    "seen": "2026-11-03T18:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/?id=11032026b",
+   "link": "https://developer.apple.com/news/releases/release-20261103b/",
    "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
   }
  ],
@@ -1474,8 +1508,38 @@
   },
   {
    "version": "26.6",
+   "build": "23G5028e",
+   "label": "beta",
+   "seen": "2026-05-26T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260526b/"
+  },
+  {
+   "version": "27.0",
+   "build": "24A5355q",
+   "label": "beta",
+   "seen": "2026-06-08T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260608c/"
+  },
+  {
+   "version": "26.6",
    "label": "beta 2",
    "seen": "2026-06-15T17:00:00+00:00"
+  },
+  {
+   "version": "26.6",
+   "build": "23G5043d",
+   "label": "beta 2",
+   "seen": "2026-06-15T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260615b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-26_6-rn"
+  },
+  {
+   "version": "27.0",
+   "build": "24A5370h",
+   "label": "beta 2",
+   "seen": "2026-06-22T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260622b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27-rn"
   },
   {
    "version": "26.6",
@@ -1484,8 +1548,32 @@
   },
   {
    "version": "26.6",
+   "build": "23G5052d",
+   "label": "beta 3",
+   "seen": "2026-06-29T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260629e/",
+   "notes": "https://developer.apple.com/go/?id=ipados-26_6-rn"
+  },
+  {
+   "version": "26.6",
    "label": "beta 4",
    "seen": "2026-07-06T17:00:00+00:00"
+  },
+  {
+   "version": "27.0",
+   "build": "24A5380h",
+   "label": "beta 3",
+   "seen": "2026-07-06T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260706h/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27-rn"
+  },
+  {
+   "version": "26.6",
+   "build": "23G5057c",
+   "label": "beta 4",
+   "seen": "2026-07-06T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260706b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-26_6-rn"
   },
   {
    "version": "26.6",
@@ -1494,15 +1582,87 @@
   },
   {
    "version": "26.6",
+   "build": "23G5065a",
+   "label": "beta 5",
+   "seen": "2026-07-13T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260713b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-26_6-rn"
+  },
+  {
+   "version": "26.6",
    "label": "RC",
    "seen": "2026-07-20T17:00:00+00:00"
+  },
+  {
+   "version": "27.0",
+   "build": "24A5390f",
+   "label": "beta 4",
+   "seen": "2026-07-20T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260720h/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27-rn"
+  },
+  {
+   "version": "26.6",
+   "build": "23G71",
+   "label": "RC",
+   "seen": "2026-07-20T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260720b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-26_6-rn"
+  },
+  {
+   "version": "27.0",
+   "build": "24A5408d",
+   "label": "beta 5",
+   "seen": "2026-08-10T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260810g/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27-rn"
+  },
+  {
+   "version": "27.0",
+   "build": "24A5418b",
+   "label": "beta 6",
+   "seen": "2026-08-17T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260817b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27_0-rn"
+  },
+  {
+   "version": "27.0",
+   "build": "24A5424a",
+   "label": "beta 7",
+   "seen": "2026-08-24T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260824b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27_0-rn"
+  },
+  {
+   "version": "27.0",
+   "build": "24A5430a",
+   "label": "beta 8",
+   "seen": "2026-08-31T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260831b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27_0-rn"
+  },
+  {
+   "version": "27.0",
+   "build": "24A435",
+   "label": "RC",
+   "seen": "2026-09-09T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260909b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27_0-rn"
+  },
+  {
+   "version": "27.2",
+   "build": "24B5084k",
+   "label": "beta",
+   "seen": "2026-09-16T17:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20260916b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27_2-rn"
   },
   {
    "version": "27.2",
    "build": "24B5089g",
    "label": "beta 2",
    "seen": "2026-09-21T17:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/?id=09212026b",
+   "link": "https://developer.apple.com/news/releases/release-20260921b/",
    "notes": "https://developer.apple.com/go/?id=ipados-27_2-rn"
   },
   {
@@ -1510,7 +1670,7 @@
    "build": "24B5099f",
    "label": "beta 3",
    "seen": "2026-10-05T18:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/?id=10052026b",
+   "link": "https://developer.apple.com/news/releases/release-20261005b/",
    "notes": "https://developer.apple.com/go/?id=ipados-27_2-rn"
   },
   {
@@ -1518,7 +1678,7 @@
    "build": "24B5110a",
    "label": "beta 4",
    "seen": "2026-10-13T17:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/?id=10132026b",
+   "link": "https://developer.apple.com/news/releases/release-20261013b/",
    "notes": "https://developer.apple.com/go/?id=ipados-27_2-rn"
   },
   {
@@ -1526,7 +1686,7 @@
    "build": "24B115",
    "label": "RC",
    "seen": "2026-10-19T17:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/?id=10192026b",
+   "link": "https://developer.apple.com/news/releases/release-20261019b/",
    "notes": "https://developer.apple.com/go/?id=ipados-27_2-rn"
   },
   {
@@ -1534,7 +1694,7 @@
    "build": "24C5037i",
    "label": "beta",
    "seen": "2026-11-03T18:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/?id=11032026b",
+   "link": "https://developer.apple.com/news/releases/release-20261103b/",
    "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
   },
   {
@@ -1542,7 +1702,15 @@
    "build": "24C5049d",
    "label": "beta 2",
    "seen": "2026-11-16T18:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/?id=11162026b",
+   "link": "https://developer.apple.com/news/releases/release-20261116b/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
+  },
+  {
+   "version": "27.3",
+   "build": "24C5058a",
+   "label": "beta 3",
+   "seen": "2026-11-30T18:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20261130e/",
    "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
   }
  ]
