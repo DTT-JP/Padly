@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-07T00:14:01+00:00",
+ "updated": "2026-12-08T06:06:06+00:00",
  "releases": [
+  {
+   "version": "26.7.4",
+   "build": "23H226",
+   "released": "2026-12-07T18:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20261207a/"
+  },
   {
    "version": "27.2.1",
    "build": "24B156",
@@ -1357,6 +1365,14 @@
  "betas": [
   {
    "version": "27.3",
+   "build": "24C65",
+   "label": "RC",
+   "seen": "2026-12-07T18:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20261207f/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
+  },
+  {
+   "version": "27.3",
    "build": "24C5058a",
    "label": "beta 3",
    "seen": "2026-11-30T18:00:00+00:00",
@@ -1711,6 +1727,14 @@
    "label": "beta 3",
    "seen": "2026-11-30T18:00:00+00:00",
    "link": "https://developer.apple.com/news/releases/release-20261130e/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
+  },
+  {
+   "version": "27.3",
+   "build": "24C65",
+   "label": "RC",
+   "seen": "2026-12-07T18:00:00+00:00",
+   "link": "https://developer.apple.com/news/releases/release-20261207f/",
    "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
   }
  ]
