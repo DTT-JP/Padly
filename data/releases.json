@@ -1,13 +1,38 @@
 {
- "updated": "2026-12-14T07:56:04+00:00",
+ "updated": "2026-12-15T13:57:28+00:00",
  "releases": [
+  {
+   "version": "27.3",
+   "build": "24C69",
+   "released": "2026-12-14T18:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20261214f/",
+   "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn",
+   "models": [
+    "iPad 9th generation and later",
+    "iPad Air 4th generation and later",
+    "iPad Pro 11-inch 2nd generation and later",
+    "iPad Pro 12.9-inch 4th generation and later",
+    "iPad mini 6th generation and later"
+   ],
+   "sec": "https://support.apple.com/en-us/150141"
+  },
   {
    "version": "26.7.4",
    "build": "23H226",
    "released": "2026-12-07T18:00:00+00:00",
    "expires": null,
    "src": "rss",
-   "link": "https://developer.apple.com/news/releases/release-20261207a/"
+   "link": "https://developer.apple.com/news/releases/release-20261207a/",
+   "models": [
+    "iPad 8th generation and later",
+    "iPad Air 3rd generation and later",
+    "iPad Pro 11-inch 1st generation and later",
+    "iPad Pro 12.9-inch 3rd generation and later",
+    "iPad mini 5th generation and later"
+   ],
+   "sec": "https://support.apple.com/en-us/150142"
   },
   {
    "version": "27.2.1",
@@ -1362,40 +1387,7 @@
    "sec": "https://support.apple.com/en-us/120308"
   }
  ],
- "betas": [
-  {
-   "version": "27.3",
-   "build": "24C65",
-   "label": "RC",
-   "seen": "2026-12-07T18:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/release-20261207f/",
-   "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
-  },
-  {
-   "version": "27.3",
-   "build": "24C5058a",
-   "label": "beta 3",
-   "seen": "2026-11-30T18:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/release-20261130e/",
-   "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
-  },
-  {
-   "version": "27.3",
-   "build": "24C5049d",
-   "label": "beta 2",
-   "seen": "2026-11-16T18:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/release-20261116b/",
-   "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
-  },
-  {
-   "version": "27.3",
-   "build": "24C5037i",
-   "label": "beta",
-   "seen": "2026-11-03T18:00:00+00:00",
-   "link": "https://developer.apple.com/news/releases/release-20261103b/",
-   "notes": "https://developer.apple.com/go/?id=ipados-27_3-rn"
-  }
- ],
+ "betas": [],
  "betaLog": [
   {
    "version": "26",
