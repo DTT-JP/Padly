@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-20T21:37:39+00:00",
+ "updated": "2026-12-22T00:37:18+00:00",
  "releases": [
+  {
+   "version": "27.3.1",
+   "build": "24C101",
+   "released": "2026-12-21T18:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20261221j/",
+   "models": [
+    "iPad 9th generation and later",
+    "iPad Air 4th generation and later",
+    "iPad Pro 11-inch 2nd generation and later",
+    "iPad Pro 12.9-inch 4th generation and later",
+    "iPad mini 6th generation and later"
+   ],
+   "sec": "https://support.apple.com/en-us/150281"
+  },
+  {
+   "version": "26.7.5",
+   "build": "23H250",
+   "released": "2026-12-21T18:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20261221d/",
+   "models": [
+    "iPad 8th generation",
+    "iPad Air 3rd generation",
+    "iPad Pro 11-inch 1st generation",
+    "iPad Pro 12.9-inch 3rd generation",
+    "iPad mini 5th generation"
+   ],
+   "sec": "https://support.apple.com/en-us/150282"
+  },
+  {
+   "version": "18.7.13",
+   "build": "22H401",
+   "released": "2026-12-21T18:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20261221b/",
+   "models": [
+    "iPad 7th generation"
+   ],
+   "sec": "https://support.apple.com/en-us/150283"
+  },
+  {
+   "version": "17.7.12",
+   "build": "21H472",
+   "released": "2026-12-21T18:00:00+00:00",
+   "expires": null,
+   "src": "rss",
+   "link": "https://developer.apple.com/news/releases/release-20261221a/",
+   "models": [
+    "iPad 6th generation",
+    "iPad Pro 10.5-inch",
+    "iPad Pro 12.9-inch 2nd generation"
+   ],
+   "sec": "https://support.apple.com/en-us/150284"
+  },
   {
    "version": "27.3",
    "build": "24C69",
